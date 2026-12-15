@@ -1,0 +1,21 @@
+{
+	"KPlugin": {
+		"Authors": [
+			{
+				"Email": "jaelenlwalker@icloud.com",
+				"Name": "Jaelen"
+			}
+		],
+		"Category": "",
+		"Description": "True Black Kuro for KDE Plasma 6",
+		"Id": "black-kuro",
+		"License": "GPLv2+",
+		"Name": "Black Kuro",
+		"ServiceTypes": ["Plasma/LookAndFeel"],
+		"Version": "1.0",
+		"Website": ""
+	},
+	"Keywords": "Desktop;Workspace;Appearance;Look and Feel;Logout;Lock;Suspend;Shutdown;Hibernate;",
+	"X-KDE-ParentApp": "",
+	"X-Plasma-MainScript": "defaults"
+}
