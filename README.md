@@ -8,7 +8,6 @@ My KDE Plasma 5.24 setup on Ubuntu 22.04 (X11).
 
 ![Terminal](screenshots/terminal.png)
 
-![Splash screen](screenshots/splash.png)
 
 
 | Touchpad | Shortcuts |
