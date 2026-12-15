@@ -10,7 +10,6 @@ My KDE Plasma 5.24 setup on Ubuntu 22.04 (X11).
 
 ![Splash screen](screenshots/splash.png)
 
-![Workspace switching](screenshots/workspace-switch.gif)
 
 | Touchpad | Shortcuts |
 |---|---|
